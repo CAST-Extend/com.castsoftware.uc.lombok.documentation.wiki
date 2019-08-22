@@ -56,7 +56,8 @@ not applicable
 <a name="Operation"></a>
 # Operation instructions
 
-not applicable     
+Drill down to folder **documentation**, and open the PDF.    
+This is the sole content of this extension, and it is for reading.            
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
