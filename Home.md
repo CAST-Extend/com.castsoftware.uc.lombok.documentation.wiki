@@ -110,6 +110,10 @@ none
 ## Version 1.0.0 Release Notes
 * Initial publication
 
+## Version 1.1.0 Release Notes
+* Chapter reorganization     
+* More details on the Delombok option    
+
 
 
 
