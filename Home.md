@@ -114,6 +114,10 @@ none
 * Chapter reorganization     
 * More details on the Delombok option    
 
+## Version 1.2.0 Release Notes
+* Updates, including with JEE Analyzer versions (in 1.0.x and 1.2.x branches) fixing the first annotations    
+* Addition of a new page : Lombok annotations - the list versus the QRs    
+
 
 
 
