@@ -118,6 +118,7 @@ none
 * Updates, including with JEE Analyzer versions (in 1.0.x and 1.2.x branches) fixing the first annotations    
 * Addition of a new page : Lombok annotations - the list versus the QRs    
 
-
+## Version 1.3.0 Release Notes
+* Update of page : Lombok annotations - the list versus the QRs : new consequence for @Getter usage    
 
 
