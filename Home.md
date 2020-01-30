@@ -21,7 +21,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides documentation on how Project Lombok interacts with AIP JEE analysis and potnetial damage in analysis results.
+This extension provides documentation on how Project Lombok interacts with AIP JEE analysis and potential damage in analysis results.
 
 
 <a name="situation"></a>
@@ -33,7 +33,7 @@ How can one notice such a configuration is required ?
 * When the Java application's survey lists `Project Lombok` in libraries used.    
 * When the Maven project file lists `lombok`as dependency.    
 * When some message are listed in JEE Analyzer log.
-See detailled information inside th PDF in documentation folder.
+See detailled information inside the PDF in documentation folder.
   
 
 <a name="AIPcompatibility"></a>
@@ -77,7 +77,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Check the logs described below:     
 **JEE analyzer log**     
 
-**TODO AGR: replace with JEE analyzer messages due to Lombok annotations**    
+**TODO AGR: replace with JEE analyzer messages due to Lombok annotations (log variable not resolved,...)**    
     
 ...    
 
