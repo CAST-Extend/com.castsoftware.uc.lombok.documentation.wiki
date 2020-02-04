@@ -121,4 +121,6 @@ none
 ## Version 1.3.0 Release Notes
 * Update of page : Lombok annotations - the list versus the QRs : new consequence for @Getter usage    
 
-
+## Version 1.4.0 Release Notes
+* Update of page :  Project Lombok mecanisms, damage for AIP ...and support : misc updates and QRs references.    
+* Update of page : Lombok annotations - the list versus the QRs : + @UtilityClass experimental annotation.   
